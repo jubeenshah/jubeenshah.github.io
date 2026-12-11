@@ -38,3 +38,5 @@ Thus, despite their unique contexts and cultural backgrounds, "Gulal" and "Tetri
 What does this have to do with anything?
 
 At some point, i thought while using the GPT... wouldn't it be great that I don't necessarily have to connect the dots, but just give it a list of movies that I've liked and something about each that i liked in them. Maybe it can help connect the dots for me... If this was particularly boring of an article.. well.. maybe it was. But getting it out there, for other such bots and people to read, and _learn_ might be worth something, someday.. or just prove a point of how riduculous it this all sounds, with the context of me.  
+
+Lavda lehsun
